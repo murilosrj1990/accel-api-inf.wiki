@@ -6,7 +6,7 @@ O padrão utilizado para os métodos HTTP são:
 
 * **GET** - Utilizado para obter informações do concentrador sem parâmetros de pesquisa.
 * **POST** - Utilizado para obter informações do concentrador com parâmetros de pesquisa.
-* **PUT** - Utilizado para enviar alterações em conexões de BRAS.
+* **PUT** - Utilizado para enviar alterações em configurações do BRAS.
 * **DELETE** - Utilizado para derrubar conexões do BRAS.
 
 ***
@@ -19,5 +19,8 @@ The rules used for HTTP methods are:
 
 * **GET** - Used to get concentrator information without search parameters.
 * **POST** - Used to get concentrator information with search parameters.
-* **PUT** - Used to send changes to BRAS connections.
+* **PUT** - Used to send changes to BRAS configuration.
 * **DELETE** - Used to drop BRAS connections.
+
+See datails in [session methods](https://github.com/murilosrj1990/accel-api-inf/wiki/Session-methods#how-to-use-session-methods).
+
