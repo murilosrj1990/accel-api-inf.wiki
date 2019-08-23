@@ -22,5 +22,5 @@ The rules used for HTTP methods are:
 * **PUT** - Used to send changes to BRAS configuration.
 * **DELETE** - Used to drop BRAS connections.
 
-See datails in [session methods](https://github.com/murilosrj1990/accel-api-inf/wiki/Session-methods#how-to-use-session-methods).
+See details on how to use methods in [session methods](https://github.com/murilosrj1990/accel-api-inf/wiki/Session-methods#how-to-use-session-methods).
 
