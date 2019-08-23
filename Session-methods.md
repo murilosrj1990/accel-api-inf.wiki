@@ -1,7 +1,5 @@
 # How to use Session Methods
 
-***
-
 * **GET** http://{ACCEL_IP_ADDRESS}:3333/sessions
 
 This method return all sessions in the BRAS.
