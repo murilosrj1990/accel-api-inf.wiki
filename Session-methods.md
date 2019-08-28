@@ -10,7 +10,7 @@ Example:
 If you only need to filter on the columns you want, just add Query Parameter columns={parameters}, and order the orderBy={parameters}.
 
 Example:
-`$ curl -X GET http://localhost:3333/sessions/?orderBy=uptime&columns=uptime,sid,ifname,ip,ip6,rate-limit
+`$ curl -X GET http://localhost:3333/sessions/?orderBy=uptime&columns=uptime,sid,ifname,ip,ip6,rate-limit`
 
 
 * **DELETE** http://{ACCEL_IP_ADDRESS}:3333/sessions
