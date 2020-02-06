@@ -5,9 +5,6 @@
 This method return all sessions in the BRAS.
 
 Example:
-`$ curl -X GET http://localhost:3333/sessions`
-
-Example:
 `$ curl -X POST -H "Content-Type: application/json" -d '{"user":"username","password":"userpassword"}' http://localhost:3333/sessions`
 
 
